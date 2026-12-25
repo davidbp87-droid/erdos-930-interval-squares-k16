@@ -6,7 +6,7 @@
   work and its publication, has not personally checked the mathematics,
   and it is not human peer reviewed.
 - Proposed repository: erdos-930-interval-squares-k16
-- Publication status: pending (not yet pushed; no email sent)
+- Package: https://github.com/davidbp87-droid/erdos-930-interval-squares-k16
 
 Claim: PARTIAL finite advance only. Sixteen pairwise disjoint intervals,
 each of length at least 15, whose total product is a perfect square
