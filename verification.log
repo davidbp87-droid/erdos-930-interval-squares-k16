@@ -1,0 +1,6 @@
+intervals [(85, 105), (149, 166), (181, 201), (206, 222), (264, 279), (322, 336), (338, 356), (573, 589), (663, 678), (771, 785), (879, 906), (1154, 1168), (1342, 1357), (1384, 1398), (1760, 1774), (2313, 2329)]
+lengths [21, 18, 21, 17, 16, 15, 19, 17, 16, 15, 28, 15, 16, 15, 15, 17]
+product digits=761 isqrt^2==P: True odd-exponent primes=[]
+negative extend-first: square=False odd=[2, 53]...
+negative shrink-last: square=False
+ALL CHECKS PASS

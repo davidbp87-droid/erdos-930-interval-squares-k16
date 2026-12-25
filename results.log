@@ -1,0 +1,19 @@
+Erdos #930 search log, 25 Dec 2026, nice -n 10. Objective: popcount of xor
+of interval squarefree kernels + 10*overlap. Lengths in [d,2d], starts<=M.
+Pilots (Python): r=16 d=15 M=2000 best popcount 10-13.
+C annealer (anneal930.c):
+ 16 14 2000 3M x3 seed1    best 5
+ 24 13 2000 3M x3 seed2    best 7
+ 16 14 2000 20M x6 seed101 best 4  [1,16][28,47][53,66][73,88][93,108][135,153][154,169][272,292][296,309][323,345][471,484][532,546][552,566][832,847][1072,1086][1670,1691]
+ 20 14 2500 20M x6 seed102 best 5
+ 24 13 2500 20M x6 seed103 best 5
+ 32 14 3000 20M x6 seed104 best 8
+ 16 15 2000 20M x6 seed105 best 2
+ 16 15 3000 30M x8 seed201 best 0  <-- WITNESS (restart 7, iter 24925838)
+   intervals: [85,105][149,166][181,201][206,222][264,279][322,336][338,356][573,589][663,678][771,785][879,906][1154,1168][1342,1357][1384,1398][1760,1774][2313,2329]
+ 16 14 3000 30M x8 seed202 best 4
+Meet-in-the-middle finisher (finish930.py): no 1- or 2-interval replacement
+(starts<=6000-8000) fixes the popcount-4 (d=14) or popcount-2 (d=15) configs.
+HiGHS MIP (binary selection + parity rows, probing off): infeasible for
+r=16 d=14 starts<=1200 (10s); time-limit/no family at larger M. Not used
+in the claim.
